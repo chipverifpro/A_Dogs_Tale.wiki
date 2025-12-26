@@ -26,7 +26,7 @@ Manipulation: no opposable thumb limits object handling.  Items usually carried 
 
 Phobias: what frightens a dog like sharp unexpected sounds, eye contact, posture.
 
-No avoidance of "gross".  Mud puddles, stink, dirty food.
+No avoidance of "gross".  Mud puddles, stink, dirty food. [see notes](https://github.com/chipverifpro/A_Dogs_Tale/wiki/Doggy-Differences-(scientific))
 
 Tails.  Nonverbal communication.  Emotion visibility.  Other posture cues like ear position, direct gaze avoidance/intimidation.
 
