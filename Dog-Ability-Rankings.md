@@ -36,78 +36,97 @@ Coordination and reaction time.
 Dodging, balance, obstacle avoidance.
 
 🧠 2. Ranked Table (1–10 Scale)
-Dog Breed
-Scent
-Dig
-Train
-Jump
-Size
-Strength
-Fight
-Speed
-Cute
-Agility
-Notes
-German Shepherd
-9
-6
-10
-7
-8
-9
-9
-7
-6
-8
-All-around hero; excels in obedience and combat.
-Cur (mixed hunting dog)
-8
-9
-7
-7
-7
-8
-8
-8
-6
-8
-Excellent tracker/fighter hybrid; great in wild terrain.
-Pug
-3
-4
-5
-3
-3
-2
-2
-3
-10
-4
-Pure charisma build; use for social or comic relief events.
-Corgi
-6
-7
-8
-5
-4
-5
-5
-6
-8
-7
-Good utility dog; strong personality; compact explorer.
-Chihuahua
-4
-3
-4
-6
-2
-2
-5
-7
-9
-9
-Small, fast, loud—good distraction or scout class.
+
+<table border="1" cellpadding="6" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Dog Breed</th>
+      <th>Scent</th>
+      <th>Dig</th>
+      <th>Train</th>
+      <th>Jump</th>
+      <th>Size</th>
+      <th>Strength</th>
+      <th>Fight</th>
+      <th>Speed</th>
+      <th>Cute</th>
+      <th>Agility</th>
+      <th>Notes</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>German Shepherd</td>
+      <td>9</td>
+      <td>6</td>
+      <td>10</td>
+      <td>7</td>
+      <td>8</td>
+      <td>9</td>
+      <td>9</td>
+      <td>7</td>
+      <td>6</td>
+      <td>8</td>
+      <td>All-around hero; excels in obedience and combat.</td>
+    </tr>
+    <tr>
+      <td>Cur (mixed hunting dog)</td>
+      <td>8</td>
+      <td>9</td>
+      <td>7</td>
+      <td>7</td>
+      <td>7</td>
+      <td>8</td>
+      <td>8</td>
+      <td>8</td>
+      <td>6</td>
+      <td>8</td>
+      <td>Excellent tracker/fighter hybrid; great in wild terrain.</td>
+    </tr>
+    <tr>
+      <td>Pug</td>
+      <td>3</td>
+      <td>4</td>
+      <td>5</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>2</td>
+      <td>3</td>
+      <td>10</td>
+      <td>4</td>
+      <td>Pure charisma build; use for social or comic relief events.</td>
+    </tr>
+    <tr>
+      <td>Corgi</td>
+      <td>6</td>
+      <td>7</td>
+      <td>8</td>
+      <td>5</td>
+      <td>4</td>
+      <td>5</td>
+      <td>5</td>
+      <td>6</td>
+      <td>8</td>
+      <td>7</td>
+      <td>Good utility dog; strong personality; compact explorer.</td>
+    </tr>
+    <tr>
+      <td>Chihuahua</td>
+      <td>4</td>
+      <td>3</td>
+      <td>4</td>
+      <td>6</td>
+      <td>2</td>
+      <td>2</td>
+      <td>5</td>
+      <td>7</td>
+      <td>9</td>
+      <td>9</td>
+      <td>Small, fast, loud—good distraction or scout class.</td>
+    </tr>
+  </tbody>
+</table>
 
 ⚔️ 3. Suggested Class Roles
 Breed
