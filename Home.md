@@ -24,3 +24,5 @@ The links below aren't all there yet.  Use the wiki topics list to jump to diffe
 ## Status
 
 * Feature Implementation Status
+
+![Screenshot_20251229_192835_ChatGPT](https://github.com/user-attachments/assets/3fe8ee6a-493b-4d01-b33d-f7c63c2f87a5)
