@@ -57,5 +57,12 @@ We are using a Large Language Model (LLM) to drive high-level decision-making fo
 
 For a comprehensive overview of all the elements that make this game unique, please refer to [[What-makes-A-Dog's-Perspective-unique]].
 
+### Unexpected AI behaviors
 
+Anybody who uses AI as much as I do has seen some odd behaviors.  I'll keep some notes here... [[AI-Hallucinations]]
+
+
+***
+
+This is what ChatGPT summarized my 2025 as in a picture during a rather interesting retrospective of my work...
 ![Screenshot_20251229_192835_ChatGPT](https://github.com/user-attachments/assets/3fe8ee6a-493b-4d01-b33d-f7c63c2f87a5)
