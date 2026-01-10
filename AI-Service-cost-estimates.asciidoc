@@ -1,0 +1,9 @@
+January 2026 Gemini estimated the following based on my roughly estimated usage pattern.
+
+`+Model                  Provider                 Input Cost (per 1M) Output Cost (per 1M)  Cost per 1k Requests
+DeepSeek V3.2           DeepSeek                .28	                .42	                  .46
+Gemini 2.5 Flash-Lite   Google                  .10	                .40	                  .72
+GPT-5 Nano              OpenAI                  .05	                .40	                  .52
+GPT-4o Mini             OpenAI                  .15	                .60	                  .08
+Claude 3.5 Haiku        Anthropic               .80	                .00	                  .40
+Llama 4 Maverick (8B)   Various (Groq/Tog.)     .20	                .25	                  .00+`
