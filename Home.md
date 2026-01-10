@@ -51,7 +51,11 @@ The game's AI is built on a robust command and task system that allows for compl
 
 ### LLM Integration
 
-We are using a Large Language Model (LLM) to drive high-level decision-making for our NPCs and to generate dynamic, context-aware dialogue. For an example of how this system works in practice, see the [[Example-LLM-driving-Human]].
+We are using a Large Language Model (LLM) to drive high-level decision-making for our NPCs and to generate dynamic, context-aware dialogue. For an example of how this system works in practice, see the [[Example-LLM-driving-Human]].  
+
+### The Cost of AI
+
+Worried about runtime costs and how to make this commercially viable, I've done some rough guestimates and research on API usage pricing [[AI-Service-cost-estimates]] as well as what performance we could expect on low and high end gaming computers.  TBD.
 
 ### The Unique Perspective
 
