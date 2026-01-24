@@ -69,6 +69,9 @@ For a comprehensive overview of all the elements that make this game unique, ple
 
 Anybody who uses AI as much as I do has seen some odd behaviors.  I'll keep some notes here... [[AI-Hallucinations]]
 
+### Style Guide
+After the LLM interface implementation seemed to be more complex than necessary, I gave ChatGPT some new guidelines:
+[[Coding-style-guidelines-update]]
 
 ***
 
