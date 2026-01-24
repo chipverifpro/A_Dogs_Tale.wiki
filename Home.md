@@ -57,6 +57,10 @@ We are using a Large Language Model (LLM) to drive high-level decision-making fo
 
 Worried about runtime costs and how to make this commercially viable, I've done some rough guestimates and research on API usage pricing [[AI-Service-cost-estimates]] as well as what performance we could expect on low and high end gaming computers.  TBD.
 
+### Local models
+Using Ollama for local AI options, ChatGPT compares the different available models and makes recommendations: 
+[[Ollama-AI-models-analysis]]
+
 ### The Unique Perspective
 
 For a comprehensive overview of all the elements that make this game unique, please refer to [[What-makes-A-Dog's-Perspective-unique]].
