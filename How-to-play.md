@@ -1,16 +1,16 @@
 # How to play: A Dog's Tale
 
-The main interaction with your dog is to walk around.
+The main interaction with your dog is to walk around and interact with items and Agents.
 
 Keyboard:
 <li>WASD or Arrow Keys - Walk around, turn
 <li>QE - Strafe left/right
 <li>F - Scent Fog view (a dog's view of the world, partial color blindness, with enhanced scent fog)
-<li>I - Inventory (same as the Inventory button at the top of the screen)
+<li>I - Inventory/Interact (same as the Inventory button at the top of the screen)
 <li>ZX - Zoom in and out
 <li>Tab - Switch camera views.  They are Perspective, First Person, Overhead, Nose Cam
-<li>` - Change camera to free-flying.  Movement keys control the camera position, mouse turns the view. press ` again the exit the mode.  It may be necessary to change cameras (Tab) to return to the player.
-<li>
+<li>` - Change camera to free-flying.  Movement keys control the camera position, mouse turns the view. press ` again the exit the mode.  It is necessary to change cameras (Tab) to return to the player.
+<li>Del - Return to Main Menu
 
 Mouse:
 <li>Click: Go to destination
@@ -37,7 +37,7 @@ Left side buttons are:
 <P>
 Emote:
 <li>--A panel slides down that allows expressing an emotion.  When other Agents see this, they may respond.
-<img width="317" height="311" alt="Screenshot 2026-05-06 at 5 37 36 PM" src="https://github.com/user-attachments/assets/03bf5e2e-9e7c-468e-b035-3905ded3ba61" />
+<br><img width="317" height="311" alt="Screenshot 2026-05-06 at 5 37 36 PM" src="https://github.com/user-attachments/assets/03bf5e2e-9e7c-468e-b035-3905ded3ba61" />
 <P>
 Speed:
 <li>--1,2,3 pawprints are Sneak, Walk, Run.  Affects movement speed and noise level footsteps generate.
@@ -64,4 +64,11 @@ This normally shows the last notice that occured.  The icon to the left is the c
 <img width="506" height="150" alt="Screenshot 2026-05-06 at 5 35 16 PM" src="https://github.com/user-attachments/assets/450a5c27-d030-4665-bfef-56a27b625752" /><br>
 Hovering over the bottom of the screen expands this to show three events.  A scrollbar on the right allows reviewing earlier messages.
 <P>
-
+<H3>Special Actions</H3>
+To tie a <b>leash</b> to an Agent, press the Use button while holding a rope in the Inventory screen while another Agent is on the right side.  A 3m long leash will connect the Agent to you.
+<P>
+To <b>open a locked chest</b>, press the Use button while holding a key in the Inventory screen while the locked chest is on the right side.  The contents of the chest will appear and be selectable.
+<P>
+To <b>dig a hole</b>, press the 'v' key.  To fill it in, press 'v' again.  If there is an item on the ground, it will become buried, safe from other Agents picking it up.  You can dig it up again later when you need it.
+<P>
+To <b>throw</b> an item, use the throw button in the Inventory/Interaction screen.
