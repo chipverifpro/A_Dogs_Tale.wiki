@@ -3,18 +3,26 @@
 The main interaction with your dog is to walk around and interact with items and Agents.
 
 Keyboard:
+
 <li>WASD or Arrow Keys - Walk around, turn
 <li>QE - Strafe left/right
-<li>F - Scent Fog view (a dog's view of the world, partial color blindness, with enhanced scent fog)
-<li>I - Inventory/Interact (same as the Inventory button at the top of the screen)
-<li>ZX - Zoom in and out
+<li>Left Shift - Sprint (temporarily use speed run)
+<li>B - Bark plus Emote
+<li>I - Interaction Panel toggle
+<li>M - Mark Territory (emit scent)
+<li>V - Dig
+<li>F - Formation Change
+<li>H - Scent Fog view (a dog's view of the world: partial color blindness, with enhanced scent fog)
+<li>1,2,3,4,5 - Interaction Tabs
+<li>` - Toggle camera to free-flying.  Movement keys control the camera position, mouse turns the view. press ` again the exit the mode and return to previous camera mode.
 <li>Tab - Switch camera views.  They are Perspective, First Person, Overhead, Nose Cam
-<li>` - Change camera to free-flying.  Movement keys control the camera position, mouse turns the view. press ` again the exit the mode.  It is necessary to change cameras (Tab) to return to the player.
+<li>ZX - Zoom in and out
 <li>Del - Return to Main Menu
+<li>Esc - Exit dialogs
 
 Mouse:
 <li>Click: Go to destination
-<li>Shift-Click on agent: Open interaction wheel on target
+<li>Shift-Click on agent: Open Social Tab with target selected
 
 On-Screen buttons:
 <br><img width="537" height="86" alt="Screenshot 2026-05-03 at 2 40 55 PM" src="https://github.com/user-attachments/assets/cfc82ad0-2e97-47b2-84b0-599dd152238a" /><br>
